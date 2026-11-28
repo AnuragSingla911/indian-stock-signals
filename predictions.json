@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T15:03:19Z",
+  "generated_at": "2026-11-28T23:22:48Z",
   "horizon_days": 21,
   "universe_size": 96,
   "model_trained": true,
   "model_name": "HistGradientBoostingClassifier",
-  "model_samples": 13107,
+  "model_samples": 13122,
   "disclaimer": "Educational and informational use only. This is NOT investment advice, a recommendation, or a solicitation to buy or sell any security. Markets are risky and model signals do not guarantee future results. Consult a SEBI-registered adviser before investing.",
   "insights": {
     "macro": {
@@ -12,9 +12,17 @@
       "usd_inr_1m_change": -0.0227,
       "brent_1m_return": -0.1724,
       "summary": "Nifty up 12.6% over 1M (risk-on); INR strengthening (-2.3% USD/INR 1M); Brent down 17.2% (margin tailwind)",
-      "as_of": "2026-11-28T15:02:53Z"
+      "as_of": "2026-11-28T23:22:31Z"
     },
     "stock_highlights": [
+      {
+        "symbol": "PNB",
+        "headline": "SBI, PNB, Bank of Baroda: PSBs in focus as lenders report record asset quality; advances grow 15% in 5 years - Upstox",
+        "sentiment": 1.0,
+        "publisher": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYWltWEtHcXFHV3FwQXdvRmZRbjhmQUN6am4teXhxWXNXc3dCWm5rS2RKRUlleS1zSUloSXZENXVIX2d6cmRpREJNOHJ6TmtKcGVPRTVJUjRWbXRyM2RKOXZyMnhmTnFNYVMtOVl5X3Bvd0tHTkFyQnYxOVRURE1vSnpYeTdiZkFhVjBpMVhrdTMydUpIaVdlWjVUWHFqeUlfMDF5ODVSbFhyTzI1Z3dnOWFuY3FJbmlQZGRXN3ZJNXFkdXJDSGpNYnZXVUgxS0tKTFZia0Y0WDdjbDhFeUxzUDFzZGxBQnprLW9pNkxBWFliVEU?oc=5",
+        "published_at": "2026-11-27"
+      },
       {
         "symbol": "ICICIBANK",
         "headline": "MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here\u2019s what charts show - Upstox",
@@ -24,28 +32,28 @@
         "published_at": "2026-11-26"
       },
       {
-        "symbol": "BANKBARODA",
-        "headline": "Bank of Baroda (NSE: BANKBARODA): Dehradun bribery investigation - Kalkine India",
-        "sentiment": -1.0,
-        "publisher": "Kalkine India",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDZzRmlOc3UxUlNkazJMN281UUFYOVc2RDlRaHZxZFp5dk9GaDJpLXcxd0JmREdxQllhaHdtRmZOaHJfeFlVRnF2bW41SXU4clItSU15WnB0YXZMd2lDT0FrbmFjekY3UVFUSmpDdWF2QUd3bk84eWlfUk04MlRSc2syT213WG1NenJCYUdTR1ZqekF5VThUeEVMTGEtUUtiOUh0TTc2NA?oc=5",
-        "published_at": "2026-11-20"
+        "symbol": "PERSISTENT",
+        "headline": "5 these stocks India 2026: Strong Future Roadmaps - Univest",
+        "sentiment": 1.0,
+        "publisher": "Univest",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3V21FT0pzRXVJZ2NOSl85dXRvbElmbWU0R3VPSlMzb0ctMzdDdjZaemZHLXBWSWI1cHVFaXFqQkNESUZVWE1SWGNsWXhtLXp4aUg4WWQwMWl2TGp6aFJXSFhWcFBETnl2NlRoNjVUS09LOGtydE9R?oc=5",
+        "published_at": "2026-11-23"
       },
       {
-        "symbol": "PERSISTENT",
-        "headline": "Zee Business. . Why are MCX, BSE and NSE witnessing strong action? Which AI and power equipment stocks are rallying? Why have sugar stocks regained their sweetness? Why are FMCG stocks witnessing profit booking? Prestige and Lodha rally: What sh - Facebook",
-        "sentiment": 1.0,
-        "publisher": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWWcyVnZCT084UENvVkZIX190SExyNkl1NGxPeVNzUDh5eHFVM2VBYXM1VkFwak5IR3lqcEQ1aF9oQ09QWEJ4cGFOMlRxdmZ1am5ScHJQb2hrNlROTjFNUEF6SjF6NTFsZ2FQaUp2QXc1dGllWUhIQnNaelR0Qk9WNXlTaVhhYkZNeDk0cjh3b3ZvdE5RVnVwdGdJQV9iUlNxdFFNY3drMGFsN2dSQ3h0SFg2dXNQWDRyN3p0b1paM3Nfd2FXdndIXzZ6M1hsTlFpbm5vQ09Wekt2b2ZVbVpWUU1B?oc=5",
-        "published_at": "2026-11-26"
+        "symbol": "HCLTECH",
+        "headline": "Top gainers and losers, Nov 27: Shriram Finance falls 4%, Bajaj Auto, HCLTech down 3%, BEL up 2%; check full list - Upstox",
+        "sentiment": -1.0,
+        "publisher": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeldhTFZTQUY0VDlqT2M1OE1MM3JoS3E0RkkxbVpEOG5ldXdCMC0zdTlHTGZaelpETlRkZlZyZTRKNnJMVTduOTFTVFB3THFQSEtnOTh4MXBkS0VXMDJ5RTdBaTJscVdXSzdjSjJDTGdtS3loX1g0MDZubGp6eXp2Y3NTTjRlYlRjSkFSYW85eGx2OEtWM2VSd3JST0RNS19aX3BoUnNOYkdOUDhIMFh1Uk15RW1tN2VRTEtQTVhBSzBnUGVrakQybk9uc251Wk9xQVpYVUo3SjJLM0ZpcFpsOXQ1Z3V6WmJxcXBfbVpxVXdJQThNRzcw?oc=5",
+        "published_at": "2026-11-27"
       },
       {
         "symbol": "MPHASIS",
-        "headline": "NSE shares hit Rs 2,400; stock gains 38% in a month; check targets, outlook - Business Today",
+        "headline": "Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today? - Kotak Neo",
         "sentiment": 1.0,
-        "publisher": "Business Today",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY0RQVEZuUU5WN3NnR1FfWmUwR0hBbGw2SDRoUHVpMGZFeldISXZaSVBDdGFOMm0yVFBNZFVmckY0YjBUcC1MbHdEeGVVTk85dVZKNzc5M0dpMVJKTk1aMXYtM1JMV1lXclNRQ20yTFlVMHZzcHY4bzMzOXhJOW9iRGFXbFVPYTJRQzJodW14YXFuTXRpOGMtQ0NEeDFSX2pta2Rxb29HeGJ0WXRtV2pOMEYtYlU0X3VzRlNpUGVkemV5dWtJUEsyNEJQdU95dndmYUFMUtIB2gFBVV95cUxPQ1kwT3JNSXZZLWItTmhDa1NPQnpkdlJfcFZ5azdmRFNlcmNZSmVhLVZhNmdHSVVGUGQ1U25ld2kwSnRQcXpZS1RITzZYZzV5Y0tFdlFJcjBIR09ieG16VHJIdVRMb0E2V2t2RTJueUJxbktyUEh3dVBYX2VlZTcxN3pLSm1VT3k4NGJtTzRiXzJYTmx5UDY5WXI1emZkdkJLVmxrRWh6SXgtU1RfUmszUjljclVRQlE3ZUxmUDQyM1hodkRGZTcyUzRaUlJreU5OM0UxbnpQU1dFZw?oc=5",
-        "published_at": "2026-11-26"
+        "publisher": "Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGNRVXd2MlJ4LTVfRlUwWWU5YU8yYXNtOGZNSEl2MWxzOWh0d2thTVVFTTNfV3gydlQzcEtJYTdNWUptUWRyczBaTzRwY1JuOTlhVlBQRENJSkUtdElfalo2YkZWbGUwc1RHZGoxV2gya1U0Q0RtSTg3Z2xKdmFPYTk4M1owaEhOY0xsdnJ2d3lXbWFIYllmTjRHeG1HcHVYN0NUWE9vTUxvY0IyT29ZN2o2SG90UjdzbG00RWtIeWt1R1FEZGFwLVdnalI?oc=5",
+        "published_at": "2026-11-25"
       },
       {
         "symbol": "TORNTPHARM",
@@ -56,12 +64,12 @@
         "published_at": "2026-11-25"
       },
       {
-        "symbol": "DRREDDY",
-        "headline": "Dr. Reddy's Laboratories Share Price Fall Streak: 2.28% - Univest",
-        "sentiment": -1.0,
-        "publisher": "Univest",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVU9BazVwcmp5blZ0RU81ZVBwY2lKNEdwRHZYeUVKaWRvWm1kbURhZnFFZ2F2NzhnZEZ1RnlJcm1oRjhCTHZ5REs0MkdtT0xNcEJKQnZTUDk1NUFsbTVzVDhBclVxYjNpc1RpRk5EaHZXdWRCTnhRdGFGcnNWVkV5ZkFxaHhmUjBPYkN3TWdHMA?oc=5",
-        "published_at": "2026-11-23"
+        "symbol": "CIPLA",
+        "headline": "J.P. Morgan sees Indian stocks rise further in 2027 after 'great comeback' of 2026 - Reuters",
+        "sentiment": 1.0,
+        "publisher": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWRmQXRtWGtJcjVxUnJtb3JhWHItaTMtanZUcll1emlBaUFzZU1Eay11ZV9neGRlVnRKMXlMNDVnTDkwMDdjeHVMcUJhRldlUnVzZy11Q2ZYT05Mb3ZZWGRYSDFKT0dtM0t4Z2IweGpmZDZKR2pOSjRHSW5KRE1JQXpWX1VBRlpWTDgtdllpNFprV3RjTUYwWkZFSGo4cEJ3dDlaeUNYU0s4dm9DYUNhWV9qdGRfTUFqUkpDaA?oc=5",
+        "published_at": "2026-11-26"
       },
       {
         "symbol": "DLF",
@@ -70,14 +78,6 @@
         "publisher": "Upstox",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeDQxdUttb1drZHFxRVpyd0ZVMnBmMzF0anFtbUh1dXk0ak5IY1VEZno4MkdpTUptOGJuTmxyVEF5LUJoQVNOWnJQMy1lbE1Dekt5dzQ5ZlJzU1Y4THllaHZJNXFzT2tRV3dKR3c5eXFPMnFkQUJqVmpKUi1aaFAxZzBhWUtxNWZidHFIMmVzYW1SN0VRQlNLTkF1eU1kcVIyZTluODAxb1RCRzFvYlZYRDFDaVE1WDU1ejVtQTc0U3c1TEQxdlNVdndBVTJrTkdkZEU1ZkFSaFpSZDlUTVRjZUpmVXQ1ZW5GdU1B?oc=5",
         "published_at": "2026-11-26"
-      },
-      {
-        "symbol": "PHOENIXLTD",
-        "headline": "The Phoenix Mills (PHOENIXLTD) Share Price Fall Streak Extends to Second Straight Session - Univest",
-        "sentiment": -1.0,
-        "publisher": "Univest",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGVKUUd2QWpzbXkwbnVrRXpXelh1M2E2YjQ1X3RkaHpxOC1KcHdlM2RfN2ZsMjU4VkktQ1hJWDRMT3R4ZnJscjZYSkFzRGE3M21jOE5NUGIyai13dE80Z0dwTWNWWkZtODNGUTQxMXpHWkxGUlRJemU3VjNobU92dzFjOWpPNUE?oc=5",
-        "published_at": "2026-11-27"
       }
     ]
   },
@@ -93,18 +93,18 @@
           "yahoo_symbol": "PNB.NS",
           "name": "Punjab National Bank",
           "composite_score": 100.0,
-          "up_probability": 0.455,
+          "up_probability": 0.487,
           "factors": {
-            "momentum": 1.53,
-            "trend": 1.69,
+            "momentum": 1.59,
+            "trend": 1.7,
             "quality": 0.6,
             "value": 2.34,
-            "lowvol": 0.15,
-            "sentiment": -0.62
+            "lowvol": 0.12,
+            "sentiment": 0.86
           },
-          "news_sentiment": 0.0,
-          "news_headline": "PNB Share Price - Upstox",
-          "rationale": "Ranks highly on very strong valuation (P/B), very strong profit margin, very strong valuation (P/E); composite score 100/100; model up-probability 45%. Watch: weak news coverage.",
+          "news_sentiment": 0.22,
+          "news_headline": "SBI, PNB, Bank of Baroda: PSBs in focus as lenders report record asset quality; advances grow 15% in 5 years - Upstox",
+          "rationale": "Ranks highly on very strong 3-month return, very strong valuation (P/B), very strong profit margin; composite score 100/100; model up-probability 49%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PNB",
             "yahoo": "https://finance.yahoo.com/quote/PNB.NS"
@@ -115,18 +115,18 @@
           "yahoo_symbol": "ICICIBANK.NS",
           "name": "ICICI Bank",
           "composite_score": 99.0,
-          "up_probability": 0.502,
+          "up_probability": 0.544,
           "factors": {
-            "momentum": 0.83,
-            "trend": 1.0,
+            "momentum": 0.87,
+            "trend": 1.01,
             "quality": 0.31,
             "value": 0.1,
-            "lowvol": 0.62,
-            "sentiment": 1.47
+            "lowvol": 0.61,
+            "sentiment": 1.66
           },
-          "news_sentiment": 0.42,
+          "news_sentiment": 0.6,
           "news_headline": "MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here\u2019s what charts show - Upstox",
-          "rationale": "Ranks highly on very strong news coverage, strong news sentiment, strong profit margin; composite score 99/100; model up-probability 50%; recent news tone positive.",
+          "rationale": "Ranks highly on very strong news sentiment, strong news coverage, strong 6-month return; composite score 99/100; model up-probability 54%; recent news tone positive.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ICICIBANK",
             "yahoo": "https://finance.yahoo.com/quote/ICICIBANK.NS"
@@ -136,19 +136,19 @@
           "symbol": "KOTAKBANK",
           "yahoo_symbol": "KOTAKBANK.NS",
           "name": "Kotak Mahindra Bank",
-          "composite_score": 96.9,
-          "up_probability": 0.502,
+          "composite_score": 97.9,
+          "up_probability": 0.518,
           "factors": {
-            "momentum": 1.32,
-            "trend": 0.76,
+            "momentum": 1.37,
+            "trend": 0.78,
             "quality": 0.27,
             "value": 0.09,
-            "lowvol": 0.83,
-            "sentiment": 0.02
+            "lowvol": 0.82,
+            "sentiment": -0.05
           },
           "news_sentiment": 0.0,
           "news_headline": "Kotak Mahindra Bank (NSEI:KOTAKBANK) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "rationale": "Ranks highly on very strong 3-month return, very strong price vs 200-DMA, strong 6-month return; composite score 97/100; model up-probability 50%.",
+          "rationale": "Ranks highly on very strong 3-month return, very strong price vs 200-DMA, strong 6-month return; composite score 98/100; model up-probability 52%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:KOTAKBANK",
             "yahoo": "https://finance.yahoo.com/quote/KOTAKBANK.NS"
@@ -159,18 +159,18 @@
           "yahoo_symbol": "FEDERALBNK.NS",
           "name": "Federal Bank",
           "composite_score": 95.8,
-          "up_probability": 0.505,
+          "up_probability": 0.568,
           "factors": {
-            "momentum": 1.26,
-            "trend": 0.31,
+            "momentum": 1.29,
+            "trend": 0.33,
             "quality": 0.5,
             "value": 0.44,
-            "lowvol": 0.61,
-            "sentiment": 0.02
+            "lowvol": 0.6,
+            "sentiment": -1.15
           },
           "news_sentiment": 0.0,
-          "news_headline": "Federal Bank FEDERALBNK ESOS Share Allotment November 2026 - Kalkine India",
-          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong profit margin, strong 50/200-DMA trend; composite score 96/100; model up-probability 51%. Watch: weak volume trend.",
+          "news_headline": null,
+          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong profit margin, strong 6-month return; composite score 96/100; model up-probability 57%. Watch: very weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:FEDERALBNK",
             "yahoo": "https://finance.yahoo.com/quote/FEDERALBNK.NS"
@@ -180,19 +180,19 @@
           "symbol": "BANKBARODA",
           "yahoo_symbol": "BANKBARODA.NS",
           "name": "Bank of Baroda",
-          "composite_score": 94.8,
-          "up_probability": 0.457,
+          "composite_score": 92.7,
+          "up_probability": 0.502,
           "factors": {
-            "momentum": 0.23,
+            "momentum": 0.25,
             "trend": 0.47,
             "quality": 0.29,
             "value": 2.89,
-            "lowvol": 0.3,
-            "sentiment": -0.23
+            "lowvol": 0.27,
+            "sentiment": -0.68
           },
-          "news_sentiment": -0.2,
-          "news_headline": "Bank of Baroda (NSE: BANKBARODA): Dehradun bribery investigation - Kalkine India",
-          "rationale": "Ranks highly on very strong valuation (P/B), very strong valuation (P/E), strong volume trend; composite score 95/100; model up-probability 46%. Watch: weak news sentiment.",
+          "news_sentiment": 0.0,
+          "news_headline": "Bank of Baroda Share: Cons Every Investor Must Know in 2026 - Univest",
+          "rationale": "Ranks highly on very strong valuation (P/B), very strong valuation (P/E), strong volume trend; composite score 93/100; model up-probability 50%. Watch: weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BANKBARODA",
             "yahoo": "https://finance.yahoo.com/quote/BANKBARODA.NS"
@@ -211,18 +211,18 @@
           "yahoo_symbol": "LTIM.NS",
           "name": "LTIMindtree",
           "composite_score": 79.2,
-          "up_probability": 0.464,
+          "up_probability": 0.498,
           "factors": {
-            "momentum": 0.13,
-            "trend": 0.07,
+            "momentum": 0.15,
+            "trend": 0.08,
             "quality": 0.06,
             "value": 1.03,
             "lowvol": 1.47,
-            "sentiment": -0.34
+            "sentiment": -0.68
           },
           "news_sentiment": 0.0,
           "news_headline": "LTM (NSEI:LTM) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "rationale": "Ranks highly on strong valuation (P/E), strong low volatility, strong 50/200-DMA trend; composite score 79/100; model up-probability 46%.",
+          "rationale": "Ranks highly on strong valuation (P/E), strong low volatility, strong 50/200-DMA trend; composite score 79/100; model up-probability 50%. Watch: weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LTIM",
             "yahoo": "https://finance.yahoo.com/quote/LTIM.NS"
@@ -232,19 +232,19 @@
           "symbol": "COFORGE",
           "yahoo_symbol": "COFORGE.NS",
           "name": "Coforge",
-          "composite_score": 75.0,
-          "up_probability": 0.486,
+          "composite_score": 77.1,
+          "up_probability": 0.494,
           "factors": {
-            "momentum": 1.22,
-            "trend": 0.97,
+            "momentum": 1.27,
+            "trend": 0.99,
             "quality": -0.37,
             "value": -0.42,
-            "lowvol": -0.54,
-            "sentiment": -0.14
+            "lowvol": -0.59,
+            "sentiment": -0.22
           },
-          "news_sentiment": 0.0,
-          "news_headline": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com",
-          "rationale": "Ranks highly on very strong 6-month return, very strong price vs 200-DMA, strong 50/200-DMA trend; composite score 75/100; model up-probability 49%.",
+          "news_sentiment": -0.08,
+          "news_headline": "Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE and BSE; Advent May Offload Up to 10% Stake - Kotak Neo",
+          "rationale": "Ranks highly on very strong 6-month return, very strong price vs 200-DMA, strong 50/200-DMA trend; composite score 77/100; model up-probability 49%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:COFORGE",
             "yahoo": "https://finance.yahoo.com/quote/COFORGE.NS"
@@ -254,66 +254,66 @@
           "symbol": "PERSISTENT",
           "yahoo_symbol": "PERSISTENT.NS",
           "name": "Persistent Systems",
-          "composite_score": 67.7,
-          "up_probability": 0.477,
+          "composite_score": 61.5,
+          "up_probability": 0.507,
           "factors": {
-            "momentum": 0.67,
-            "trend": 0.59,
+            "momentum": 0.7,
+            "trend": 0.61,
             "quality": -0.42,
-            "value": -0.79,
-            "lowvol": -0.07,
-            "sentiment": 1.13
+            "value": -0.8,
+            "lowvol": -0.11,
+            "sentiment": 0.44
           },
-          "news_sentiment": 0.38,
-          "news_headline": "Zee Business. . Why are MCX, BSE and NSE witnessing strong action? Which AI and power equipment stocks are rallying? Why have sugar stocks regained their sweetness? Why are FMCG stocks witnessing profit booking? Prestige and Lodha rally: What sh - Facebook",
-          "rationale": "Ranks highly on strong price vs 200-DMA, strong news sentiment, strong 50/200-DMA trend; composite score 68/100; model up-probability 48%; recent news tone positive. Watch: weak earnings growth.",
+          "news_sentiment": 0.25,
+          "news_headline": "5 these stocks India 2026: Strong Future Roadmaps - Univest",
+          "rationale": "Ranks highly on strong price vs 200-DMA, strong 6-month return, strong 50/200-DMA trend; composite score 62/100; model up-probability 51%. Watch: weak earnings growth.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PERSISTENT",
             "yahoo": "https://finance.yahoo.com/quote/PERSISTENT.NS"
           }
         },
         {
-          "symbol": "MPHASIS",
-          "yahoo_symbol": "MPHASIS.NS",
-          "name": "Mphasis",
-          "composite_score": 65.6,
-          "up_probability": 0.503,
-          "factors": {
-            "momentum": 0.12,
-            "trend": 0.37,
-            "quality": -0.18,
-            "value": -0.22,
-            "lowvol": -0.22,
-            "sentiment": 1.48
-          },
-          "news_sentiment": 0.45,
-          "news_headline": "NSE shares hit Rs 2,400; stock gains 38% in a month; check targets, outlook - Business Today",
-          "rationale": "Ranks highly on strong news sentiment, strong news coverage, strong 50/200-DMA trend; composite score 66/100; model up-probability 50%; recent news tone positive.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MPHASIS",
-            "yahoo": "https://finance.yahoo.com/quote/MPHASIS.NS"
-          }
-        },
-        {
           "symbol": "HCLTECH",
           "yahoo_symbol": "HCLTECH.NS",
           "name": "HCL Technologies",
-          "composite_score": 50.0,
-          "up_probability": 0.464,
+          "composite_score": 57.3,
+          "up_probability": 0.49,
           "factors": {
-            "momentum": 0.54,
-            "trend": 0.26,
+            "momentum": 0.58,
+            "trend": 0.27,
             "quality": -0.09,
-            "value": -0.21,
-            "lowvol": -0.47,
-            "sentiment": -0.34
+            "value": -0.22,
+            "lowvol": -0.52,
+            "sentiment": 0.18
           },
-          "news_sentiment": 0.0,
-          "news_headline": "HCL Technologies (NSE: HCLTECH) : Why technology services and chips matters - Kalkine India",
-          "rationale": "Ranks highly on strong 6-month return, strong 50/200-DMA trend, strong 3-month return; composite score 50/100; model up-probability 46%. Watch: weak volume trend.",
+          "news_sentiment": -0.08,
+          "news_headline": "Top gainers and losers, Nov 27: Shriram Finance falls 4%, Bajaj Auto, HCLTech down 3%, BEL up 2%; check full list - Upstox",
+          "rationale": "Ranks highly on strong 6-month return, strong 50/200-DMA trend, strong news coverage; composite score 57/100; model up-probability 49%. Watch: weak volume trend.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HCLTECH",
             "yahoo": "https://finance.yahoo.com/quote/HCLTECH.NS"
+          }
+        },
+        {
+          "symbol": "MPHASIS",
+          "yahoo_symbol": "MPHASIS.NS",
+          "name": "Mphasis",
+          "composite_score": 55.2,
+          "up_probability": 0.49,
+          "factors": {
+            "momentum": 0.14,
+            "trend": 0.37,
+            "quality": -0.18,
+            "value": -0.22,
+            "lowvol": -0.25,
+            "sentiment": 0.83
+          },
+          "news_sentiment": 0.33,
+          "news_headline": "Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today? - Kotak Neo",
+          "rationale": "Ranks highly on strong 50/200-DMA trend, strong news sentiment, above-average news coverage; composite score 55/100; model up-probability 49%; recent news tone positive.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:MPHASIS",
+            "yahoo": "https://finance.yahoo.com/quote/MPHASIS.NS"
           }
         }
       ]
@@ -328,19 +328,19 @@
           "symbol": "DIVISLAB",
           "yahoo_symbol": "DIVISLAB.NS",
           "name": "Divi's Laboratories",
-          "composite_score": 97.9,
-          "up_probability": 0.452,
+          "composite_score": 96.9,
+          "up_probability": 0.48,
           "factors": {
-            "momentum": 2.54,
-            "trend": 1.41,
+            "momentum": 2.48,
+            "trend": 1.43,
             "quality": 0.61,
             "value": -0.94,
-            "lowvol": -0.77,
-            "sentiment": -0.62
+            "lowvol": -0.82,
+            "sentiment": -0.68
           },
           "news_sentiment": 0.0,
           "news_headline": "Divi's Laboratories (NSEI:DIVISLAB) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "rationale": "Ranks highly on very strong 6-month return, very strong 12-1 month momentum, very strong 3-month return; composite score 98/100; model up-probability 45%. Watch: weak news coverage.",
+          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong 6-month return, very strong 3-month return; composite score 97/100; model up-probability 48%. Watch: weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DIVISLAB",
             "yahoo": "https://finance.yahoo.com/quote/DIVISLAB.NS"
@@ -350,19 +350,19 @@
           "symbol": "AUROPHARMA",
           "yahoo_symbol": "AUROPHARMA.NS",
           "name": "Aurobindo Pharma",
-          "composite_score": 93.8,
-          "up_probability": 0.49,
+          "composite_score": 82.3,
+          "up_probability": 0.452,
           "factors": {
-            "momentum": 1.3,
-            "trend": 0.86,
+            "momentum": 1.34,
+            "trend": 0.88,
             "quality": -0.3,
             "value": 0.01,
-            "lowvol": 0.52,
-            "sentiment": 0.34
+            "lowvol": 0.5,
+            "sentiment": -0.68
           },
           "news_sentiment": 0.0,
-          "news_headline": "Aurobindo Pharma IEPF Share Transfer Notice Nov 2026 - Kalkine India",
-          "rationale": "Ranks highly on very strong 12-1 month momentum, strong price vs 200-DMA, strong 50/200-DMA trend; composite score 94/100; model up-probability 49%.",
+          "news_headline": "Aurobindo Pharma (NSEI:AUROPHARMA) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "rationale": "Ranks highly on very strong 12-1 month momentum, strong price vs 200-DMA, strong 50/200-DMA trend; composite score 82/100; model up-probability 45%. Watch: weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:AUROPHARMA",
             "yahoo": "https://finance.yahoo.com/quote/AUROPHARMA.NS"
@@ -372,19 +372,19 @@
           "symbol": "TORNTPHARM",
           "yahoo_symbol": "TORNTPHARM.NS",
           "name": "Torrent Pharmaceuticals",
-          "composite_score": 72.9,
-          "up_probability": 0.471,
+          "composite_score": 74.0,
+          "up_probability": 0.488,
           "factors": {
-            "momentum": 0.71,
-            "trend": 0.53,
+            "momentum": 0.73,
+            "trend": 0.54,
             "quality": -0.47,
             "value": -0.86,
             "lowvol": 1.24,
-            "sentiment": 0.49
+            "sentiment": 0.45
           },
           "news_sentiment": 0.33,
           "news_headline": "Torrent Pharmaceuticals Ltd. Share Price Rise Streak Today - Univest",
-          "rationale": "Ranks highly on strong 12-1 month momentum, strong low volatility, strong 50/200-DMA trend; composite score 73/100; model up-probability 47%; recent news tone positive. Watch: weak valuation (P/E).",
+          "rationale": "Ranks highly on strong 12-1 month momentum, strong low volatility, strong 50/200-DMA trend; composite score 74/100; model up-probability 49%; recent news tone positive. Watch: weak valuation (P/E).",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TORNTPHARM",
             "yahoo": "https://finance.yahoo.com/quote/TORNTPHARM.NS"
@@ -394,44 +394,44 @@
           "symbol": "ZYDUSLIFE",
           "yahoo_symbol": "ZYDUSLIFE.NS",
           "name": "Zydus Lifesciences",
-          "composite_score": 66.7,
-          "up_probability": 0.482,
+          "composite_score": 62.5,
+          "up_probability": 0.485,
           "factors": {
-            "momentum": 0.68,
-            "trend": 0.21,
+            "momentum": 0.69,
+            "trend": 0.22,
             "quality": -0.47,
             "value": -0.28,
-            "lowvol": 0.2,
-            "sentiment": 0.68
+            "lowvol": 0.17,
+            "sentiment": 0.65
           },
           "news_sentiment": 0.0,
           "news_headline": "Zydus Life shares dip 3% on USFDA's CRL to new drug; MOFSL stays 'neutral' - Business Standard",
-          "rationale": "Ranks highly on very strong news coverage, very strong 12-1 month momentum, strong 50/200-DMA trend; composite score 67/100; model up-probability 48%. Watch: weak earnings growth.",
+          "rationale": "Ranks highly on very strong news coverage, very strong 12-1 month momentum, strong 50/200-DMA trend; composite score 62/100; model up-probability 48%. Watch: weak earnings growth.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE",
             "yahoo": "https://finance.yahoo.com/quote/ZYDUSLIFE.NS"
           }
         },
         {
-          "symbol": "DRREDDY",
-          "yahoo_symbol": "DRREDDY.NS",
-          "name": "Dr. Reddy's Laboratories",
-          "composite_score": 61.5,
-          "up_probability": 0.494,
+          "symbol": "CIPLA",
+          "yahoo_symbol": "CIPLA.NS",
+          "name": "Cipla",
+          "composite_score": 59.4,
+          "up_probability": 0.498,
           "factors": {
-            "momentum": 0.68,
-            "trend": 0.14,
-            "quality": -0.85,
-            "value": -0.26,
-            "lowvol": 0.97,
-            "sentiment": -0.06
+            "momentum": -0.05,
+            "trend": 0.53,
+            "quality": -0.76,
+            "value": -0.31,
+            "lowvol": 1.5,
+            "sentiment": 0.46
           },
-          "news_sentiment": -0.17,
-          "news_headline": "Dr. Reddy's Laboratories Share Price Fall Streak: 2.28% - Univest",
-          "rationale": "Ranks highly on strong 3-month return, strong 50/200-DMA trend, strong low volatility; composite score 62/100; model up-probability 49%. Watch: very weak volume trend.",
+          "news_sentiment": 0.2,
+          "news_headline": "J.P. Morgan sees Indian stocks rise further in 2027 after 'great comeback' of 2026 - Reuters",
+          "rationale": "Ranks highly on strong low volatility, strong 50/200-DMA trend, above-average volume trend; composite score 59/100; model up-probability 50%. Watch: weak earnings growth.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DRREDDY",
-            "yahoo": "https://finance.yahoo.com/quote/DRREDDY.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CIPLA",
+            "yahoo": "https://finance.yahoo.com/quote/CIPLA.NS"
           }
         }
       ]
@@ -446,19 +446,19 @@
           "symbol": "DLF",
           "yahoo_symbol": "DLF.NS",
           "name": "DLF",
-          "composite_score": 91.7,
-          "up_probability": 0.408,
+          "composite_score": 94.8,
+          "up_probability": 0.476,
           "factors": {
-            "momentum": 1.06,
-            "trend": 0.95,
+            "momentum": 1.12,
+            "trend": 0.96,
             "quality": 0.65,
             "value": -0.47,
-            "lowvol": 0.38,
-            "sentiment": 0.71
+            "lowvol": 0.35,
+            "sentiment": 0.55
           },
-          "news_sentiment": 0.11,
+          "news_sentiment": 0.14,
           "news_headline": "MCX, ICICI Bank, Laurus Labs: 8 stocks that hit record highs on November 26; here\u2019s what charts show - Upstox",
-          "rationale": "Ranks highly on very strong profit margin, very strong 6-month return, very strong price vs 200-DMA; composite score 92/100; model up-probability 41%.",
+          "rationale": "Ranks highly on very strong profit margin, very strong 6-month return, very strong price vs 200-DMA; composite score 95/100; model up-probability 48%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DLF",
             "yahoo": "https://finance.yahoo.com/quote/DLF.NS"
@@ -468,19 +468,19 @@
           "symbol": "PHOENIXLTD",
           "yahoo_symbol": "PHOENIXLTD.NS",
           "name": "Phoenix Mills",
-          "composite_score": 81.2,
-          "up_probability": 0.497,
+          "composite_score": 85.4,
+          "up_probability": 0.574,
           "factors": {
-            "momentum": 1.09,
-            "trend": 0.81,
+            "momentum": 1.14,
+            "trend": 0.82,
             "quality": 0.17,
             "value": -0.77,
-            "lowvol": 0.21,
-            "sentiment": -0.61
+            "lowvol": 0.18,
+            "sentiment": -1.15
           },
-          "news_sentiment": -0.4,
-          "news_headline": "The Phoenix Mills (PHOENIXLTD) Share Price Fall Streak Extends to Second Straight Session - Univest",
-          "rationale": "Ranks highly on strong 3-month return, strong profit margin, strong price vs 200-DMA; composite score 81/100; model up-probability 50%; recent news tone negative. Watch: very weak news sentiment.",
+          "news_sentiment": 0.0,
+          "news_headline": null,
+          "rationale": "Ranks highly on strong 3-month return, strong price vs 200-DMA, strong profit margin; composite score 85/100; model up-probability 57%. Watch: very weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PHOENIXLTD",
             "yahoo": "https://finance.yahoo.com/quote/PHOENIXLTD.NS"
@@ -490,19 +490,19 @@
           "symbol": "OBEROIRLTY",
           "yahoo_symbol": "OBEROIRLTY.NS",
           "name": "Oberoi Realty",
-          "composite_score": 71.9,
-          "up_probability": 0.514,
+          "composite_score": 67.7,
+          "up_probability": 0.489,
           "factors": {
-            "momentum": 0.15,
-            "trend": 0.53,
+            "momentum": 0.17,
+            "trend": 0.54,
             "quality": 0.63,
             "value": -0.18,
-            "lowvol": 0.32,
-            "sentiment": -0.62
+            "lowvol": 0.29,
+            "sentiment": -0.68
           },
           "news_sentiment": 0.0,
           "news_headline": "Oberoi Realty (NSEI:OBEROIRLTY) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "rationale": "Ranks highly on very strong profit margin, strong 50/200-DMA trend, above-average price vs 200-DMA; composite score 72/100; model up-probability 51%. Watch: weak news coverage.",
+          "rationale": "Ranks highly on very strong profit margin, strong 50/200-DMA trend, above-average price vs 200-DMA; composite score 68/100; model up-probability 49%. Watch: weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:OBEROIRLTY",
             "yahoo": "https://finance.yahoo.com/quote/OBEROIRLTY.NS"
@@ -512,19 +512,19 @@
           "symbol": "PRESTIGE",
           "yahoo_symbol": "PRESTIGE.NS",
           "name": "Prestige Estates Projects",
-          "composite_score": 42.7,
-          "up_probability": 0.44,
+          "composite_score": 47.9,
+          "up_probability": 0.511,
           "factors": {
-            "momentum": 0.52,
-            "trend": 1.39,
+            "momentum": 0.56,
+            "trend": 1.4,
             "quality": -0.98,
             "value": -0.64,
-            "lowvol": -1.14,
-            "sentiment": 0.43
+            "lowvol": -1.2,
+            "sentiment": 0.18
           },
           "news_sentiment": 0.0,
           "news_headline": "Prestige Estate Share Price - Live NSE: PRESTIGE Stock Price & Chart - Upstox",
-          "rationale": "Ranks highly on very strong price vs 50-DMA, strong price vs 200-DMA, strong 6-month return; composite score 43/100; model up-probability 44%. Watch: weak earnings growth.",
+          "rationale": "Ranks highly on very strong price vs 50-DMA, strong 6-month return, strong price vs 200-DMA; composite score 48/100; model up-probability 51%. Watch: weak earnings growth.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PRESTIGE",
             "yahoo": "https://finance.yahoo.com/quote/PRESTIGE.NS"
@@ -534,19 +534,19 @@
           "symbol": "BRIGADE",
           "yahoo_symbol": "BRIGADE.NS",
           "name": "Brigade Enterprises",
-          "composite_score": 39.6,
-          "up_probability": 0.445,
+          "composite_score": 34.4,
+          "up_probability": 0.464,
           "factors": {
-            "momentum": -0.13,
-            "trend": 0.79,
+            "momentum": -0.1,
+            "trend": 0.8,
             "quality": -0.29,
             "value": -0.07,
-            "lowvol": -1.3,
-            "sentiment": 0.9
+            "lowvol": -1.36,
+            "sentiment": 0.42
           },
-          "news_sentiment": 0.4,
-          "news_headline": "NSE receives RBI's approval to launch corporate bond index futures - Business Standard",
-          "rationale": "Ranks highly on strong news sentiment, strong 50/200-DMA trend, strong 6-month return; composite score 40/100; model up-probability 45%; recent news tone positive. Watch: weak low volatility.",
+          "news_sentiment": 0.0,
+          "news_headline": "Nifty Realty hits 52-wk high, up 3% led by Prestige, Brigade Enterprises - IndiaIPO",
+          "rationale": "Ranks highly on strong news coverage, strong 50/200-DMA trend, strong 6-month return; composite score 34/100; model up-probability 46%. Watch: weak low volatility.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BRIGADE",
             "yahoo": "https://finance.yahoo.com/quote/BRIGADE.NS"
@@ -561,113 +561,113 @@
       "sector_rationale": "Infrastructure & Capital Goods: 3M sector momentum up 1.4%; 67% of constituents above their 200-DMA.",
       "stocks": [
         {
-          "symbol": "ADANIPORTS",
-          "yahoo_symbol": "ADANIPORTS.NS",
-          "name": "Adani Ports & SEZ",
-          "composite_score": 84.4,
-          "up_probability": 0.533,
-          "factors": {
-            "momentum": 0.7,
-            "trend": 0.34,
-            "quality": 0.36,
-            "value": -0.34,
-            "lowvol": -0.41,
-            "sentiment": 1.12
-          },
-          "news_sentiment": 0.67,
-          "news_headline": "Adani Enterprises, Adani Power shares rise 2%: Here\u2019s why Adani Group stocks are in focus on Nov 26 - Upstox",
-          "rationale": "Ranks highly on very strong news sentiment, very strong profit margin, strong 50/200-DMA trend; composite score 84/100; model up-probability 53%; recent news tone positive.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ADANIPORTS",
-            "yahoo": "https://finance.yahoo.com/quote/ADANIPORTS.NS"
-          }
-        },
-        {
           "symbol": "HAL",
           "yahoo_symbol": "HAL.NS",
           "name": "Hindustan Aeronautics",
-          "composite_score": 74.0,
-          "up_probability": 0.473,
+          "composite_score": 72.9,
+          "up_probability": 0.481,
           "factors": {
-            "momentum": 0.45,
-            "trend": 0.47,
+            "momentum": 0.47,
+            "trend": 0.48,
             "quality": 0.4,
             "value": -0.59,
-            "lowvol": 0.43,
-            "sentiment": 0.6
+            "lowvol": 0.41,
+            "sentiment": 0.45
           },
-          "news_sentiment": 0.5,
+          "news_sentiment": 0.33,
           "news_headline": "HAL, Mazagon, BEL, BEML, GRSE, Unimech, Midhani: Defence stocks rise upto 15% today; check top picks - Business Today",
-          "rationale": "Ranks highly on very strong news sentiment, strong profit margin, strong 50/200-DMA trend; composite score 74/100; model up-probability 47%; recent news tone positive.",
+          "rationale": "Ranks highly on strong profit margin, strong 50/200-DMA trend, strong news sentiment; composite score 73/100; model up-probability 48%; recent news tone positive.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HAL",
             "yahoo": "https://finance.yahoo.com/quote/HAL.NS"
           }
         },
         {
-          "symbol": "BEL",
-          "yahoo_symbol": "BEL.NS",
-          "name": "Bharat Electronics",
-          "composite_score": 58.3,
-          "up_probability": 0.57,
+          "symbol": "ADANIPORTS",
+          "yahoo_symbol": "ADANIPORTS.NS",
+          "name": "Adani Ports & SEZ",
+          "composite_score": 69.8,
+          "up_probability": 0.561,
           "factors": {
-            "momentum": -0.25,
-            "trend": -0.32,
-            "quality": 0.27,
-            "value": -0.76,
-            "lowvol": 0.81,
-            "sentiment": 0.67
+            "momentum": 0.72,
+            "trend": 0.35,
+            "quality": 0.36,
+            "value": -0.34,
+            "lowvol": -0.45,
+            "sentiment": -1.15
           },
-          "news_sentiment": 1.0,
-          "news_headline": "HAL, Mazagon, BEL, BEML, GRSE, Unimech, Midhani: Defence stocks rise upto 15% today; check top picks - Business Today",
-          "rationale": "Ranks highly on very strong news sentiment, strong low volatility, above-average profit margin; composite score 58/100; model up-probability 57%; recent news tone positive. Watch: weak news coverage.",
+          "news_sentiment": 0.0,
+          "news_headline": null,
+          "rationale": "Ranks highly on very strong profit margin, strong 50/200-DMA trend, strong 12-1 month momentum; composite score 70/100; model up-probability 56%. Watch: very weak news coverage.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BEL",
-            "yahoo": "https://finance.yahoo.com/quote/BEL.NS"
-          }
-        },
-        {
-          "symbol": "BHEL",
-          "yahoo_symbol": "BHEL.NS",
-          "name": "Bharat Heavy Electricals",
-          "composite_score": 55.2,
-          "up_probability": 0.474,
-          "factors": {
-            "momentum": 0.78,
-            "trend": 0.12,
-            "quality": 0.1,
-            "value": -0.6,
-            "lowvol": -1.16,
-            "sentiment": 0.88
-          },
-          "news_sentiment": 0.33,
-          "news_headline": "PSU stocks today: BEML surges 7.27%, GRSE jumps 5%, Bank of India gains 4.87%, NALCO up 2.59% - Business Upturn",
-          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong earnings growth, strong 50/200-DMA trend; composite score 55/100; model up-probability 47%; recent news tone positive. Watch: weak low volatility.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BHEL",
-            "yahoo": "https://finance.yahoo.com/quote/BHEL.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ADANIPORTS",
+            "yahoo": "https://finance.yahoo.com/quote/ADANIPORTS.NS"
           }
         },
         {
           "symbol": "LT",
           "yahoo_symbol": "LT.NS",
           "name": "Larsen & Toubro",
-          "composite_score": 53.1,
-          "up_probability": 0.482,
+          "composite_score": 56.2,
+          "up_probability": 0.498,
           "factors": {
-            "momentum": -0.04,
-            "trend": -0.2,
+            "momentum": -0.03,
+            "trend": -0.19,
             "quality": -0.34,
             "value": -0.41,
-            "lowvol": 1.19,
-            "sentiment": 0.96
+            "lowvol": 1.18,
+            "sentiment": 0.93
           },
           "news_sentiment": 0.5,
           "news_headline": "NSE Top 10 Entry: Shares Hit Record High of Rs 2,332 - theopenpress.in",
-          "rationale": "Ranks highly on very strong news sentiment, strong low volatility; composite score 53/100; model up-probability 48%; recent news tone positive. Watch: weak profit margin.",
+          "rationale": "Ranks highly on very strong news sentiment, strong low volatility; composite score 56/100; model up-probability 50%; recent news tone positive. Watch: weak profit margin.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT",
             "yahoo": "https://finance.yahoo.com/quote/LT.NS"
+          }
+        },
+        {
+          "symbol": "BEL",
+          "yahoo_symbol": "BEL.NS",
+          "name": "Bharat Electronics",
+          "composite_score": 51.0,
+          "up_probability": 0.5,
+          "factors": {
+            "momentum": -0.25,
+            "trend": -0.31,
+            "quality": 0.27,
+            "value": -0.76,
+            "lowvol": 0.8,
+            "sentiment": 1.2
+          },
+          "news_sentiment": 0.21,
+          "news_headline": "NSE Secures RBI Nod for Corporate Bond Index Futures After SEBI Clearance in October; Launch Date Awaited - Kotak Neo",
+          "rationale": "Ranks highly on very strong news coverage, above-average low volatility, above-average profit margin; composite score 51/100; model up-probability 50%. Watch: weak 50/200-DMA trend.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BEL",
+            "yahoo": "https://finance.yahoo.com/quote/BEL.NS"
+          }
+        },
+        {
+          "symbol": "ABB",
+          "yahoo_symbol": "ABB.NS",
+          "name": "ABB India",
+          "composite_score": 46.9,
+          "up_probability": 0.561,
+          "factors": {
+            "momentum": 0.37,
+            "trend": 0.38,
+            "quality": 0.07,
+            "value": -0.94,
+            "lowvol": -0.31,
+            "sentiment": -1.15
+          },
+          "news_sentiment": 0.0,
+          "news_headline": null,
+          "rationale": "Ranks highly on very strong 12-1 month momentum, strong 50/200-DMA trend, above-average profit margin; composite score 47/100; model up-probability 56%. Watch: very weak news coverage.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ABB",
+            "yahoo": "https://finance.yahoo.com/quote/ABB.NS"
           }
         }
       ]
