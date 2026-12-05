@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:19:41Z",
+  "generated_at": "2026-12-05T06:00:40Z",
   "horizon_days": 21,
   "universe_size": 96,
   "model_trained": true,
@@ -8,19 +8,19 @@
   "disclaimer": "Educational and informational use only. This is NOT investment advice, a recommendation, or a solicitation to buy or sell any security. Markets are risky and model signals do not guarantee future results. Consult a SEBI-registered adviser before investing.",
   "insights": {
     "macro": {
-      "nifty_1m_return": 0.0942,
-      "usd_inr_1m_change": -0.0165,
-      "brent_1m_return": -0.0335,
-      "summary": "Nifty up 9.4% over 1M (risk-on); INR strengthening (-1.6% USD/INR 1M)",
-      "as_of": "2026-12-04T20:19:22Z"
+      "nifty_1m_return": 0.0793,
+      "usd_inr_1m_change": -0.0157,
+      "brent_1m_return": -0.0316,
+      "summary": "Nifty up 7.9% over 1M (risk-on); INR strengthening (-1.6% USD/INR 1M)",
+      "as_of": "2026-12-05T06:00:17Z"
     },
     "stock_highlights": [
       {
         "symbol": "PNB",
-        "headline": "PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision - Kotak Neo",
+        "headline": "Punjab National Bank (NSE:PNB) Flags Possible Impact of 3 December Bank Strike - Kalkine India",
         "sentiment": -1.0,
-        "publisher": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWRsaGhOanFURjhzTDRBY0FQbDNPZnNTbnF4OE1oNGJHMmQtV3VZcHFPbEN4Y3RLamdvMkYzUHBGOE1uY1N6MEdwQ19hb0hVNlpGQkdvLXZOV1NSMTNaMUJsTVh3cUx6R25ZNmRGZ2pNZVVrLWlDVWFETGlWUnRjeXQybzQxc2NjY3BHdGZFM25kdlBMYVZIbnZRNXQxM1hPa0RlSldBUWFOMHV5a1pxWWpVM3NXVk4yLWN1SjU3aXBVcy1xR19qZ1ZyWE12a2c?oc=5",
+        "publisher": "Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWVwc3ZLVnNVd0lqcmdKa2tXaU1LcGs1SGU5eHQ3VEo2VU5wYkdxLWRiZjU2YkpZWHBWTjFIVUJGMV9pY2hKYW1Ucm9ZNW5seUVFQzlNNGRKdzhaWkZDLUJjdmg5U0dna1RDcUk1RVlhS1hQQlozdFI1U0pXYkhtcmZhOTdxNzdQWTFhUVVYTXFqNlBpU2xIOEhYaFpXdGwzbVFwY0tGb3VTNE1YRE1VMWpKYUU5U25rOWRYV3VnTFk0YWlERnF0N3A1V2tSZ1RUOWxXRHo1V0wxdFRZWGc?oc=5",
         "published_at": "2026-12-03"
       },
       {
@@ -32,44 +32,20 @@
         "published_at": "2026-12-01"
       },
       {
-        "symbol": "KOTAKBANK",
-        "headline": "Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday\u2019s Rally - Kotak Neo",
+        "symbol": "AXISBANK",
+        "headline": "Stock Picks Today: Axis Bank, Adani Energy, Polycab India, Hyundai Motor And More On Brokerages' Radar - NDTV Profit",
         "sentiment": 1.0,
-        "publisher": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPendpQmhkd2ZzV0s3a1JxSXJfSFpNVVRqQUFqaWU3UlZOcDFvalFrdHIxVFcxZmhsNzZ6OUw1MGJMdFBFUEZaa19XSzZPT0lMRWZsRkF4c2tYZlFoTFFyRUJxUzdvT0xuakZaR0dkSmwxWTdteUpEdnJFZEZtbDh4WmlfbTlsMXNTb1U5UDlkeDdub1dIX3JqTDlPM2lVX2JjSW9ZWjBNTDBiVHRXRFdfUnZhckQxeWFKSC1nTg?oc=5",
-        "published_at": "2026-11-30"
-      },
-      {
-        "symbol": "SBIN",
-        "headline": "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
-        "sentiment": -1.0,
-        "publisher": "Univest",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1ZPTFpBRGIzOE5PSXlmOGVUczZCRnZvWVF0Ul8tS0tCaVJZVUNHQlBrYXRJcmRYYVd3Y0tCZDZCcHZYN3h2SXhrMmFqY0I1NWt4VS1uT2tmOVhkNTlNeE9vcVk5ZXh4b2Etb2xuUXVhRFpPa2pjanZ5TjFSY1VQUmJ3?oc=5",
+        "publisher": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMVJiVklZb1U3ZHNpTVJ0SllEczFuZ2FoZEM1NTlndWEyWXZ2UUxDc1I2cmpvb3B4dEpZTTJKVDJ3eHExakhPSlY1YVgtT1JSR25HMWM4ZjEtbkwwMTBmQlZESFNNUzhRM25nVHZHWEh2WVlhSUxqZHVRWjlsc19zaWpnd1JoSS1JOE5wczJpc0hVT24wUjdRQUVtNEk0QjVIb2FmZnIyM19RekFXUTZUbjhFU1ZzbVhGejZ6cjF1OTJFNkxXdk9UWi1tNEZyRG92bXRXNEszRkdLUlhaQ2hPMWVTNFVEQl9QWHZrdlRWOF90Y3AzUTdTVnVqTFVPUVZuS3hYZnhCVF9NTFh3QjF3VUJWZFRya2o4bUthX0VjONIBpwJBVV95cUxNeGtQTTlUYjRNc2FtMXRVcTR6RUdXQ29pSzVLMlF0S3g4aURmWGtxcnBtbDRxdlpiZGlSaHZka19QNUN6R1VoNTV4ajBOSEJvREVoQTU5YzE4cFR6T0t4aHZTcGZxZ2FlZll6UGR2LUNtYVBRVC01bHlHOWFuR3dyaVFRWjU3am9kNW05TUFJb1JZSGtJLS1lb2V4dGlzckFEYlBnSjUwWW5xbzVJaXZtOHlwczhvT0NxU2I5MTBrSkJMZkRuZXZlbU9PRm5DSlEwM2txbk1aSlZ2YWJQOEJMcFpEMzJvYUhTSVhaQ2xfNUNOOXNRV0FJY09zSHhhZWxjRnF0ZFBSNndEb0xKUHNWM0pqekFhVlpNY0t5akk3STRIN09WRFY0?oc=5",
         "published_at": "2026-12-01"
       },
       {
-        "symbol": "FEDERALBNK",
-        "headline": "Federal Bank Share Price Today: Price Fall and Valuation - Univest",
-        "sentiment": -1.0,
-        "publisher": "Univest",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HUVMtM0ptWVktMXo3c1JIcWVJQVRIbEo2UWdGR2hhTlRXOUI3aTBWdWstRGxlYUxjdTNGWHZvWjJMYUlRSHQ2Z1R0eXVpWkE4S3dMa0pqdVd1ZnNHNDgwREM5Z3JhUm1MX1oyZ19iT1R5Z0xPQlJaeUpuZHZNZw?oc=5",
-        "published_at": "2026-12-03"
-      },
-      {
-        "symbol": "DRREDDY",
-        "headline": "Closing Bell, 3 December 2026: Sensex Falls 263 Points, Nifty Slips Below 25,650 Ahead Of RBI Policy - Kotak Neo",
-        "sentiment": -1.0,
-        "publisher": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQU1kTzhKWEFTa3pjV2dkZFVJTUxFUG5KQzBhaUp1TWdrTDVBd2FlbUJsblFFME9SejUybWtNVWJEc3ktZ3FQWjhvblYtSm5URzRsS1JtSmFiM1pDTmlxMmY3eVB3Rk9Xd2RUY1ptTW9Qamo5bEE1dE5obVFZdGNWbmFac2lTTlFPMWF1WmtYcVNPVnU3WmNlcXd2Ylc4MXhaVl9oenl4Mkd2RHVMQ180NGtNWFo5OGc3NGR3Q2NHdGxITEVaSnV4VGk3enhlSFhZdjFDdGx3?oc=5",
-        "published_at": "2026-12-03"
-      },
-      {
         "symbol": "DLF",
-        "headline": "IndiGo Share Price Falls Over 2% as Adani Group Eyes Investment in India's Aviation Sector - Kotak Neo",
-        "sentiment": -1.0,
-        "publisher": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXVKdmFFdG9ZbXd3MHJ2c2FYb1Byd2pCVFRmQ3UxcU0xLTE5U0tJcFhWU2pGTHhpWEZPMmowVTZBbnQ0M2N2N0VlbkFLaHlmNEpoT0V3NmdKejlaeEJvQlFGcC0xVmo4ampvWURIRTQ2azJiREt6VmtBZTBuVGpSTS1BUWdaLURrUnVuZEl3b1JUc3JfcFRtWW9oUmdYWnpaWU5VbmNlUjRaYThlc3J1el9KbHdRZw?oc=5",
-        "published_at": "2026-11-30"
+        "headline": "DLF vs Prestige Estates Share: P/E, Debt, ROE and Q2 FY27 Profit - Univest",
+        "sentiment": 1.0,
+        "publisher": "Univest",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DZXNKNFRFNjhHYlpnV3p6ZHJNVEZ1azRpTk1TXy02NmdlZU5ua0Q0ZktCb1ROLVF3UkRuWGdPUkE2UHVMOEhNZ3BucmNtRU9kMHpnN1owWVpnd05ucmdGMWdiTXo?oc=5",
+        "published_at": "2026-12-04"
       },
       {
         "symbol": "PHOENIXLTD",
@@ -78,6 +54,30 @@
         "publisher": "Univest",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZlpuOGtVc2tUWEx2OWZ0TkFzajhiejg4dXd4ZTRpRk8ydGJMaG9rRGtBX09JYTdCN05qSmp5dXZkUU5XVUQ4b0lwQVFIQXlac1ByQzBpQkRhY3JBeVpDZW1zdTQxQnlMRkpJTnlObWhPYUlfc2NtTFlVVjFEQXhjdV9qX2g?oc=5",
         "published_at": "2026-11-30"
+      },
+      {
+        "symbol": "PRESTIGE",
+        "headline": "Prestige Share Price Rises 2.23%: Key Data - Univest",
+        "sentiment": 1.0,
+        "publisher": "Univest",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZEJtUjJHVkRHWlVMdy12QkZBN1BIa3hUZTlwRHN6d1NYVkJtdG8zblFTMUYxX2wtVWdMS0F0RXBScWJuQ3VpZktiVFU2MEdHcW5ScGhPXzZOYjQ3djE2c1pyOEc3cG5fUHRwbTc1NEtRTGp2WjA4eThCbXMwNnR6X0QwUEZSOGZKZENmSFdWTQ?oc=5",
+        "published_at": "2026-11-30"
+      },
+      {
+        "symbol": "BRIGADE",
+        "headline": "Brigade Housing Partnership and Commercial Paper - Kalkine India",
+        "sentiment": 1.0,
+        "publisher": "Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVjRk9vaXFxS0dYZF9tQXZjZ0x4TUNjcDRBcGZnTU1falR4Q0RTYXNWYjZIU0Jpa0FUengyV3hINmdleG16cFV1S3FKcWJ0R3d5aFZWNk5pazdkdmlPekpkZHc0eC1RS0ZIc2ZDNkN0bHUzWTI4RzEyTnFacVFNSDdYMlRkVWNhN0prcXRMTngwazNLSWI5ekFnUkFEamYtXy10SWF1TFJNNGUyc3pGUi14T0xnTlZSRTBldHhFQl8tUG13TU1rSnBBRHk2QVJvcC13bQ?oc=5",
+        "published_at": "2026-12-03"
+      },
+      {
+        "symbol": "TECHM",
+        "headline": "Tech Mahindra Share Price Today: What the Decline Shows - Univest",
+        "sentiment": -1.0,
+        "publisher": "Univest",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNZ3RhcElZUXQ3RHhTRnpXQUVmbmlCT3NqQjdwcDNQQzhfMzBuSW5rbjF4R1liZ3gzMkItWFZ6NXJyRFFfX0Q1XzZoUXBENUFYbVp2OHV1MVB4eERwaXc4b3BkTDRObmRrT2owRHVfME8wOTE5Q1dHZFpn?oc=5",
+        "published_at": "2026-12-02"
       }
     ]
   },
@@ -86,116 +86,116 @@
       "sector": "Banking",
       "display_name": "Banking & Financials",
       "sector_score": 100.0,
-      "sector_rationale": "Banking & Financials: 3M sector momentum up 9.0%; 100% of constituents above their 200-DMA.",
+      "sector_rationale": "Banking & Financials: 3M sector momentum up 11.7%; 100% of constituents above their 200-DMA.",
       "stocks": [
         {
           "symbol": "PNB",
           "yahoo_symbol": "PNB.NS",
           "name": "Punjab National Bank",
           "composite_score": 100.0,
-          "up_probability": 0.393,
+          "up_probability": 0.381,
           "factors": {
-            "momentum": 1.55,
-            "trend": 1.59,
+            "momentum": 1.54,
+            "trend": 1.68,
             "quality": 0.6,
-            "value": 2.28,
-            "lowvol": 0.03,
-            "sentiment": -0.49
+            "value": 2.31,
+            "lowvol": -0.01,
+            "sentiment": -0.12
           },
-          "news_sentiment": -0.6,
-          "news_headline": "PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision - Kotak Neo",
-          "rationale": "Ranks highly on very strong 3-month return, very strong profit margin, very strong valuation (P/B); composite score 100/100; model up-probability 39%; recent news tone negative. Watch: very weak news sentiment.",
+          "news_sentiment": -0.25,
+          "news_headline": "Punjab National Bank (NSE:PNB) Flags Possible Impact of 3 December Bank Strike - Kalkine India",
+          "rationale": "Ranks highly on very strong 3-month return, very strong profit margin, very strong valuation (P/E); composite score 100/100; model up-probability 38%. Watch: weak news sentiment.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PNB",
             "yahoo": "https://finance.yahoo.com/quote/PNB.NS"
           }
         },
         {
-          "symbol": "BANKBARODA",
-          "yahoo_symbol": "BANKBARODA.NS",
-          "name": "Bank of Baroda",
-          "composite_score": 94.8,
-          "up_probability": 0.417,
-          "factors": {
-            "momentum": 0.31,
-            "trend": 0.43,
-            "quality": 0.29,
-            "value": 2.69,
-            "lowvol": 0.2,
-            "sentiment": 0.32
-          },
-          "news_sentiment": 0.0,
-          "news_headline": "Bank of Baroda December strike notice and branch services - Kalkine India",
-          "rationale": "Ranks highly on very strong valuation (P/B), very strong valuation (P/E), strong 3-month return; composite score 95/100; model up-probability 42%. Watch: weak 50/200-DMA trend.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BANKBARODA",
-            "yahoo": "https://finance.yahoo.com/quote/BANKBARODA.NS"
-          }
-        },
-        {
           "symbol": "KOTAKBANK",
           "yahoo_symbol": "KOTAKBANK.NS",
           "name": "Kotak Mahindra Bank",
-          "composite_score": 93.8,
-          "up_probability": 0.323,
+          "composite_score": 97.9,
+          "up_probability": 0.463,
           "factors": {
-            "momentum": 1.47,
-            "trend": 0.85,
+            "momentum": 1.44,
+            "trend": 0.94,
             "quality": 0.27,
-            "value": 0.02,
-            "lowvol": 1.1,
-            "sentiment": 0.52
+            "value": 0.03,
+            "lowvol": 1.04,
+            "sentiment": -0.14
           },
-          "news_sentiment": 0.5,
-          "news_headline": "Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday\u2019s Rally - Kotak Neo",
-          "rationale": "Ranks highly on very strong 3-month return, very strong price vs 200-DMA, very strong 6-month return; composite score 94/100; model up-probability 32%; recent news tone positive. Watch: weak volume trend.",
+          "news_sentiment": 0.0,
+          "news_headline": "Kotak Mahindra Bank Limited (NSE:KOTAKBANK) Group General Counsel Resigns - Kalkine India",
+          "rationale": "Ranks highly on very strong 3-month return, very strong price vs 200-DMA, very strong 6-month return; composite score 98/100; model up-probability 46%. Watch: weak volume trend.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:KOTAKBANK",
             "yahoo": "https://finance.yahoo.com/quote/KOTAKBANK.NS"
           }
         },
         {
-          "symbol": "SBIN",
-          "yahoo_symbol": "SBIN.NS",
-          "name": "State Bank of India",
-          "composite_score": 91.7,
-          "up_probability": 0.468,
+          "symbol": "BANKBARODA",
+          "yahoo_symbol": "BANKBARODA.NS",
+          "name": "Bank of Baroda",
+          "composite_score": 95.8,
+          "up_probability": 0.381,
           "factors": {
-            "momentum": 0.39,
-            "trend": 0.35,
-            "quality": 0.11,
-            "value": 1.14,
-            "lowvol": 0.9,
-            "sentiment": 0.2
+            "momentum": 0.5,
+            "trend": 0.7,
+            "quality": 0.29,
+            "value": 2.76,
+            "lowvol": 0.01,
+            "sentiment": 0.27
           },
-          "news_sentiment": -0.17,
-          "news_headline": "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
-          "rationale": "Ranks highly on strong valuation (P/B), strong valuation (P/E), strong volume trend; composite score 92/100; model up-probability 47%. Watch: weak 50/200-DMA trend.",
+          "news_sentiment": 0.0,
+          "news_headline": "Bank of Baroda December strike notice and branch services - Kalkine India",
+          "rationale": "Ranks highly on very strong valuation (P/B), very strong valuation (P/E), very strong price vs 50-DMA; composite score 96/100; model up-probability 38%. Watch: weak 50/200-DMA trend.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:SBIN",
-            "yahoo": "https://finance.yahoo.com/quote/SBIN.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BANKBARODA",
+            "yahoo": "https://finance.yahoo.com/quote/BANKBARODA.NS"
           }
         },
         {
-          "symbol": "FEDERALBNK",
-          "yahoo_symbol": "FEDERALBNK.NS",
-          "name": "Federal Bank",
-          "composite_score": 89.6,
-          "up_probability": 0.457,
+          "symbol": "AXISBANK",
+          "yahoo_symbol": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "composite_score": 91.7,
+          "up_probability": 0.358,
           "factors": {
-            "momentum": 0.74,
-            "trend": 0.21,
-            "quality": 0.5,
-            "value": 0.46,
-            "lowvol": 0.29,
-            "sentiment": 0.05
+            "momentum": 0.5,
+            "trend": 0.79,
+            "quality": 0.66,
+            "value": 0.62,
+            "lowvol": 0.39,
+            "sentiment": 1.1
           },
-          "news_sentiment": -0.2,
-          "news_headline": "Federal Bank Share Price Today: Price Fall and Valuation - Univest",
-          "rationale": "Ranks highly on very strong profit margin, very strong 12-1 month momentum, strong 50/200-DMA trend; composite score 90/100; model up-probability 46%.",
+          "news_sentiment": 0.29,
+          "news_headline": "Stock Picks Today: Axis Bank, Adani Energy, Polycab India, Hyundai Motor And More On Brokerages' Radar - NDTV Profit",
+          "rationale": "Ranks highly on very strong profit margin, strong news coverage, strong price vs 50-DMA; composite score 92/100; model up-probability 36%.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:FEDERALBNK",
-            "yahoo": "https://finance.yahoo.com/quote/FEDERALBNK.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:AXISBANK",
+            "yahoo": "https://finance.yahoo.com/quote/AXISBANK.NS"
+          }
+        },
+        {
+          "symbol": "ICICIBANK",
+          "yahoo_symbol": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "composite_score": 88.5,
+          "up_probability": 0.358,
+          "factors": {
+            "momentum": 1.01,
+            "trend": 1.18,
+            "quality": 0.31,
+            "value": 0.04,
+            "lowvol": 0.33,
+            "sentiment": 0.09
+          },
+          "news_sentiment": 0.0,
+          "news_headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "rationale": "Ranks highly on very strong 6-month return, very strong price vs 50-DMA, strong price vs 200-DMA; composite score 88/100; model up-probability 36%.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ICICIBANK",
+            "yahoo": "https://finance.yahoo.com/quote/ICICIBANK.NS"
           }
         }
       ]
@@ -204,116 +204,116 @@
       "sector": "Pharma",
       "display_name": "Pharma & Healthcare",
       "sector_score": 90.0,
-      "sector_rationale": "Pharma & Healthcare: 3M sector momentum up 9.9%; 70% of constituents above their 200-DMA.",
+      "sector_rationale": "Pharma & Healthcare: 3M sector momentum up 11.4%; 70% of constituents above their 200-DMA.",
       "stocks": [
-        {
-          "symbol": "AUROPHARMA",
-          "yahoo_symbol": "AUROPHARMA.NS",
-          "name": "Aurobindo Pharma",
-          "composite_score": 99.0,
-          "up_probability": 0.582,
-          "factors": {
-            "momentum": 1.48,
-            "trend": 1.18,
-            "quality": -0.3,
-            "value": -0.05,
-            "lowvol": 0.55,
-            "sentiment": -0.91
-          },
-          "news_sentiment": 0.0,
-          "news_headline": null,
-          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong price vs 200-DMA, very strong 6-month return; composite score 99/100; model up-probability 58%. Watch: very weak news coverage.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:AUROPHARMA",
-            "yahoo": "https://finance.yahoo.com/quote/AUROPHARMA.NS"
-          }
-        },
         {
           "symbol": "DIVISLAB",
           "yahoo_symbol": "DIVISLAB.NS",
           "name": "Divi's Laboratories",
-          "composite_score": 97.9,
-          "up_probability": 0.437,
+          "composite_score": 99.0,
+          "up_probability": 0.592,
           "factors": {
-            "momentum": 2.41,
-            "trend": 1.39,
+            "momentum": 2.45,
+            "trend": 1.45,
             "quality": 0.61,
-            "value": -0.97,
-            "lowvol": -1.13,
-            "sentiment": -0.15
+            "value": -0.98,
+            "lowvol": -1.03,
+            "sentiment": -1.02
           },
           "news_sentiment": 0.0,
-          "news_headline": "Divi's Laboratories (NSE:DIVISLAB): Why Did It Publish a Special Window Notice for Physical Share Transfer? - Kalkine India",
-          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong 6-month return, very strong 3-month return; composite score 98/100; model up-probability 44%. Watch: weak low volatility.",
+          "news_headline": null,
+          "rationale": "Ranks highly on very strong 6-month return, very strong 3-month return, very strong price vs 200-DMA; composite score 99/100; model up-probability 59%. Watch: very weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DIVISLAB",
             "yahoo": "https://finance.yahoo.com/quote/DIVISLAB.NS"
           }
         },
         {
-          "symbol": "ZYDUSLIFE",
-          "yahoo_symbol": "ZYDUSLIFE.NS",
-          "name": "Zydus Lifesciences",
-          "composite_score": 81.2,
-          "up_probability": 0.483,
+          "symbol": "AUROPHARMA",
+          "yahoo_symbol": "AUROPHARMA.NS",
+          "name": "Aurobindo Pharma",
+          "composite_score": 92.7,
+          "up_probability": 0.349,
           "factors": {
-            "momentum": 0.79,
-            "trend": 0.25,
-            "quality": -0.47,
-            "value": -0.3,
-            "lowvol": 0.38,
-            "sentiment": 0.6
+            "momentum": 1.49,
+            "trend": 1.16,
+            "quality": -0.3,
+            "value": -0.06,
+            "lowvol": 0.58,
+            "sentiment": 0.54
           },
           "news_sentiment": 0.0,
-          "news_headline": "ZYDUSLIFE Share Price Today - Zydus Life Science on NSE/BSE - scanx.trade",
-          "rationale": "Ranks highly on very strong 12-1 month momentum, strong news coverage, strong 50/200-DMA trend; composite score 81/100; model up-probability 48%. Watch: weak earnings growth.",
+          "news_headline": "Aurobindo Pharma AUROPHARMA Orion V Centrum Investor Meet 2026 - Kalkine India",
+          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong price vs 200-DMA, strong 6-month return; composite score 93/100; model up-probability 35%.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE",
-            "yahoo": "https://finance.yahoo.com/quote/ZYDUSLIFE.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:AUROPHARMA",
+            "yahoo": "https://finance.yahoo.com/quote/AUROPHARMA.NS"
           }
         },
         {
           "symbol": "TORNTPHARM",
           "yahoo_symbol": "TORNTPHARM.NS",
           "name": "Torrent Pharmaceuticals",
-          "composite_score": 79.2,
-          "up_probability": 0.476,
+          "composite_score": 70.8,
+          "up_probability": 0.461,
           "factors": {
-            "momentum": 0.66,
-            "trend": 0.57,
+            "momentum": 0.61,
+            "trend": 0.56,
             "quality": -0.47,
-            "value": -0.86,
-            "lowvol": 1.37,
-            "sentiment": -0.15
+            "value": -0.87,
+            "lowvol": 1.35,
+            "sentiment": -0.14
           },
           "news_sentiment": 0.0,
           "news_headline": "Torrent Pharmaceuticals Share Price Today Near Yearly High - Univest",
-          "rationale": "Ranks highly on strong low volatility, strong 12-1 month momentum, strong 50/200-DMA trend; composite score 79/100; model up-probability 48%. Watch: weak valuation (P/E).",
+          "rationale": "Ranks highly on strong low volatility, strong 12-1 month momentum, strong 50/200-DMA trend; composite score 71/100; model up-probability 46%. Watch: weak valuation (P/E).",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TORNTPHARM",
             "yahoo": "https://finance.yahoo.com/quote/TORNTPHARM.NS"
           }
         },
         {
-          "symbol": "DRREDDY",
-          "yahoo_symbol": "DRREDDY.NS",
-          "name": "Dr. Reddy's Laboratories",
-          "composite_score": 75.0,
-          "up_probability": 0.412,
+          "symbol": "ZYDUSLIFE",
+          "yahoo_symbol": "ZYDUSLIFE.NS",
+          "name": "Zydus Lifesciences",
+          "composite_score": 60.4,
+          "up_probability": 0.367,
           "factors": {
-            "momentum": 0.93,
-            "trend": 0.27,
-            "quality": -0.85,
-            "value": -0.26,
-            "lowvol": 1.08,
-            "sentiment": 0.74
+            "momentum": 0.73,
+            "trend": 0.26,
+            "quality": -0.47,
+            "value": -0.31,
+            "lowvol": 0.37,
+            "sentiment": 0.83
           },
-          "news_sentiment": -0.08,
-          "news_headline": "Closing Bell, 3 December 2026: Sensex Falls 263 Points, Nifty Slips Below 25,650 Ahead Of RBI Policy - Kotak Neo",
-          "rationale": "Ranks highly on very strong 3-month return, very strong news coverage, strong 50/200-DMA trend; composite score 75/100; model up-probability 41%. Watch: weak volume trend.",
+          "news_sentiment": 0.0,
+          "news_headline": "ZYDUSLIFE Share Price Today - Zydus Life Science on NSE/BSE - scanx.trade",
+          "rationale": "Ranks highly on very strong news coverage, very strong 12-1 month momentum, strong 50/200-DMA trend; composite score 60/100; model up-probability 37%. Watch: weak earnings growth.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DRREDDY",
-            "yahoo": "https://finance.yahoo.com/quote/DRREDDY.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE",
+            "yahoo": "https://finance.yahoo.com/quote/ZYDUSLIFE.NS"
+          }
+        },
+        {
+          "symbol": "CIPLA",
+          "yahoo_symbol": "CIPLA.NS",
+          "name": "Cipla",
+          "composite_score": 56.2,
+          "up_probability": 0.387,
+          "factors": {
+            "momentum": 0.0,
+            "trend": 0.65,
+            "quality": -0.76,
+            "value": -0.33,
+            "lowvol": 1.78,
+            "sentiment": -0.14
+          },
+          "news_sentiment": 0.0,
+          "news_headline": "Cipla (NSE:CIPLA): Why Were 3,898 Equity Shares Allotted Under Its ESOS Schemes in December 2026? - Kalkine India",
+          "rationale": "Ranks highly on very strong low volatility, strong 50/200-DMA trend, above-average volume trend; composite score 56/100; model up-probability 39%. Watch: weak earnings growth.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:CIPLA",
+            "yahoo": "https://finance.yahoo.com/quote/CIPLA.NS"
           }
         }
       ]
@@ -322,116 +322,116 @@
       "sector": "Realty",
       "display_name": "Realty",
       "sector_score": 80.0,
-      "sector_rationale": "Realty: 3M sector momentum up 5.5%; 88% of constituents above their 200-DMA.",
+      "sector_rationale": "Realty: 3M sector momentum up 7.1%; 88% of constituents above their 200-DMA.",
       "stocks": [
         {
           "symbol": "DLF",
           "yahoo_symbol": "DLF.NS",
           "name": "DLF",
-          "composite_score": 84.4,
-          "up_probability": 0.335,
+          "composite_score": 90.6,
+          "up_probability": 0.358,
           "factors": {
-            "momentum": 1.05,
-            "trend": 0.88,
+            "momentum": 1.12,
+            "trend": 0.79,
             "quality": 0.65,
-            "value": -0.47,
-            "lowvol": 0.42,
-            "sentiment": -0.14
+            "value": -0.48,
+            "lowvol": 0.49,
+            "sentiment": 0.73
           },
-          "news_sentiment": -0.25,
-          "news_headline": "IndiGo Share Price Falls Over 2% as Adani Group Eyes Investment in India's Aviation Sector - Kotak Neo",
-          "rationale": "Ranks highly on very strong profit margin, very strong 6-month return, very strong price vs 200-DMA; composite score 84/100; model up-probability 34%. Watch: weak volume trend.",
+          "news_sentiment": 0.2,
+          "news_headline": "DLF vs Prestige Estates Share: P/E, Debt, ROE and Q2 FY27 Profit - Univest",
+          "rationale": "Ranks highly on very strong profit margin, very strong 6-month return, very strong price vs 200-DMA; composite score 91/100; model up-probability 36%. Watch: weak volume trend.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:DLF",
             "yahoo": "https://finance.yahoo.com/quote/DLF.NS"
           }
         },
         {
-          "symbol": "OBEROIRLTY",
-          "yahoo_symbol": "OBEROIRLTY.NS",
-          "name": "Oberoi Realty",
-          "composite_score": 83.3,
-          "up_probability": 0.472,
-          "factors": {
-            "momentum": 0.27,
-            "trend": 0.71,
-            "quality": 0.63,
-            "value": -0.2,
-            "lowvol": -0.05,
-            "sentiment": 0.2
-          },
-          "news_sentiment": 0.0,
-          "news_headline": "Oberoi Realty Share Price at fresh 52-week high, analysis - Univest",
-          "rationale": "Ranks highly on very strong profit margin, strong 50/200-DMA trend, above-average price vs 50-DMA; composite score 83/100; model up-probability 47%.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:OBEROIRLTY",
-            "yahoo": "https://finance.yahoo.com/quote/OBEROIRLTY.NS"
-          }
-        },
-        {
           "symbol": "PHOENIXLTD",
           "yahoo_symbol": "PHOENIXLTD.NS",
           "name": "Phoenix Mills",
-          "composite_score": 59.4,
-          "up_probability": 0.2,
+          "composite_score": 83.3,
+          "up_probability": 0.408,
           "factors": {
-            "momentum": 1.35,
-            "trend": 0.97,
+            "momentum": 1.31,
+            "trend": 0.96,
             "quality": 0.17,
-            "value": -0.77,
+            "value": -0.78,
             "lowvol": -0.14,
-            "sentiment": 0.52
+            "sentiment": 0.09
           },
-          "news_sentiment": 0.5,
+          "news_sentiment": 0.0,
           "news_headline": "The Phoenix Mills Share Price Gains as Realty Context Builds - Univest",
-          "rationale": "Ranks highly on very strong 6-month return, very strong 3-month return, strong price vs 200-DMA; composite score 59/100; model up-probability 20%; recent news tone positive.",
+          "rationale": "Ranks highly on very strong 3-month return, strong 6-month return, strong profit margin; composite score 83/100; model up-probability 41%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PHOENIXLTD",
             "yahoo": "https://finance.yahoo.com/quote/PHOENIXLTD.NS"
           }
         },
         {
-          "symbol": "BRIGADE",
-          "yahoo_symbol": "BRIGADE.NS",
-          "name": "Brigade Enterprises",
-          "composite_score": 29.2,
-          "up_probability": 0.374,
+          "symbol": "OBEROIRLTY",
+          "yahoo_symbol": "OBEROIRLTY.NS",
+          "name": "Oberoi Realty",
+          "composite_score": 68.8,
+          "up_probability": 0.384,
           "factors": {
-            "momentum": -0.16,
-            "trend": 0.88,
-            "quality": -0.29,
-            "value": -0.04,
-            "lowvol": -1.6,
-            "sentiment": 0.88
+            "momentum": 0.23,
+            "trend": 0.7,
+            "quality": 0.63,
+            "value": -0.21,
+            "lowvol": -0.06,
+            "sentiment": 0.27
           },
-          "news_sentiment": 0.33,
-          "news_headline": "Brigade Housing Partnership and Commercial Paper - Kalkine India",
-          "rationale": "Ranks highly on strong volume trend, strong 6-month return, strong 50/200-DMA trend; composite score 29/100; model up-probability 37%; recent news tone positive. Watch: very weak low volatility.",
+          "news_sentiment": 0.0,
+          "news_headline": "Oberoi Realty Share Price at fresh 52-week high, analysis - Univest",
+          "rationale": "Ranks highly on very strong profit margin, strong 50/200-DMA trend, above-average price vs 50-DMA; composite score 69/100; model up-probability 38%.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BRIGADE",
-            "yahoo": "https://finance.yahoo.com/quote/BRIGADE.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:OBEROIRLTY",
+            "yahoo": "https://finance.yahoo.com/quote/OBEROIRLTY.NS"
           }
         },
         {
           "symbol": "PRESTIGE",
           "yahoo_symbol": "PRESTIGE.NS",
           "name": "Prestige Estates Projects",
-          "composite_score": 17.7,
-          "up_probability": 0.274,
+          "composite_score": 31.2,
+          "up_probability": 0.381,
           "factors": {
-            "momentum": 0.56,
-            "trend": 1.4,
+            "momentum": 0.5,
+            "trend": 1.36,
             "quality": -0.98,
-            "value": -0.64,
-            "lowvol": -1.74,
-            "sentiment": 0.49
+            "value": -0.65,
+            "lowvol": -1.75,
+            "sentiment": 0.62
           },
           "news_sentiment": 0.33,
           "news_headline": "Prestige Share Price Rises 2.23%: Key Data - Univest",
-          "rationale": "Ranks highly on very strong price vs 50-DMA, strong volume trend, strong 6-month return; composite score 18/100; model up-probability 27%; recent news tone positive. Watch: very weak low volatility.",
+          "rationale": "Ranks highly on very strong price vs 50-DMA, strong volume trend, strong 6-month return; composite score 31/100; model up-probability 38%; recent news tone positive. Watch: very weak low volatility.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:PRESTIGE",
             "yahoo": "https://finance.yahoo.com/quote/PRESTIGE.NS"
+          }
+        },
+        {
+          "symbol": "BRIGADE",
+          "yahoo_symbol": "BRIGADE.NS",
+          "name": "Brigade Enterprises",
+          "composite_score": 30.2,
+          "up_probability": 0.379,
+          "factors": {
+            "momentum": -0.2,
+            "trend": 0.86,
+            "quality": -0.29,
+            "value": -0.05,
+            "lowvol": -1.61,
+            "sentiment": 1.07
+          },
+          "news_sentiment": 0.33,
+          "news_headline": "Brigade Housing Partnership and Commercial Paper - Kalkine India",
+          "rationale": "Ranks highly on strong volume trend, strong news coverage, strong 6-month return; composite score 30/100; model up-probability 38%; recent news tone positive. Watch: very weak low volatility.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BRIGADE",
+            "yahoo": "https://finance.yahoo.com/quote/BRIGADE.NS"
           }
         }
       ]
@@ -440,25 +440,47 @@
       "sector": "IT",
       "display_name": "Information Technology",
       "sector_score": 70.0,
-      "sector_rationale": "Information Technology: 3M sector momentum up 3.5%; 100% of constituents above their 200-DMA.",
+      "sector_rationale": "Information Technology: 3M sector momentum up 4.5%; 100% of constituents above their 200-DMA.",
       "stocks": [
+        {
+          "symbol": "TECHM",
+          "yahoo_symbol": "TECHM.NS",
+          "name": "Tech Mahindra",
+          "composite_score": 77.1,
+          "up_probability": 0.392,
+          "factors": {
+            "momentum": 1.11,
+            "trend": 0.37,
+            "quality": -0.2,
+            "value": 0.36,
+            "lowvol": -0.51,
+            "sentiment": 0.88
+          },
+          "news_sentiment": 0.14,
+          "news_headline": "Tech Mahindra Share Price Today: What the Decline Shows - Univest",
+          "rationale": "Ranks highly on strong news coverage, strong price vs 200-DMA, strong 6-month return; composite score 77/100; model up-probability 39%. Watch: very weak volume trend.",
+          "chart_links": {
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TECHM",
+            "yahoo": "https://finance.yahoo.com/quote/TECHM.NS"
+          }
+        },
         {
           "symbol": "COFORGE",
           "yahoo_symbol": "COFORGE.NS",
           "name": "Coforge",
-          "composite_score": 71.9,
-          "up_probability": 0.424,
+          "composite_score": 76.0,
+          "up_probability": 0.384,
           "factors": {
-            "momentum": 0.9,
-            "trend": 1.11,
+            "momentum": 1.11,
+            "trend": 1.25,
             "quality": -0.37,
-            "value": -0.44,
-            "lowvol": -0.39,
-            "sentiment": 0.35
+            "value": -0.45,
+            "lowvol": -0.48,
+            "sentiment": 0.73
           },
-          "news_sentiment": -0.06,
-          "news_headline": "Coforge Share Price News: Intraday Decline and Peer Check - Univest",
-          "rationale": "Ranks highly on very strong price vs 200-DMA, very strong 6-month return, strong 50/200-DMA trend; composite score 72/100; model up-probability 42%.",
+          "news_sentiment": 0.2,
+          "news_headline": "Coforge Wins \u2018Excellence in Exports Growth \u2013 Services\u2019 Award at Dun & Bradstreet India\u2019s Top 500 Value Creators 2026 Summit - EquityBulls",
+          "rationale": "Ranks highly on very strong 6-month return, very strong price vs 200-DMA, strong 50/200-DMA trend; composite score 76/100; model up-probability 38%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:COFORGE",
             "yahoo": "https://finance.yahoo.com/quote/COFORGE.NS"
@@ -468,19 +490,19 @@
           "symbol": "LTIM",
           "yahoo_symbol": "LTIM.NS",
           "name": "LTIMindtree",
-          "composite_score": 65.6,
-          "up_probability": 0.348,
+          "composite_score": 74.0,
+          "up_probability": 0.404,
           "factors": {
-            "momentum": 0.03,
-            "trend": -0.0,
+            "momentum": -0.0,
+            "trend": 0.01,
             "quality": 0.06,
             "value": 1.02,
-            "lowvol": 1.73,
-            "sentiment": -0.15
+            "lowvol": 1.72,
+            "sentiment": -0.14
           },
           "news_sentiment": 0.0,
           "news_headline": "LTIMindtree Share Price Today, LTIMindtree Stock Price Live NSE/BSE Updates - The Economic Times",
-          "rationale": "Ranks highly on very strong low volatility, strong valuation (P/E), strong 50/200-DMA trend; composite score 66/100; model up-probability 35%.",
+          "rationale": "Ranks highly on very strong low volatility, strong valuation (P/E), strong 50/200-DMA trend; composite score 74/100; model up-probability 40%.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LTIM",
             "yahoo": "https://finance.yahoo.com/quote/LTIM.NS"
@@ -490,19 +512,19 @@
           "symbol": "TCS",
           "yahoo_symbol": "TCS.NS",
           "name": "Tata Consultancy Services",
-          "composite_score": 58.3,
-          "up_probability": 0.549,
+          "composite_score": 64.6,
+          "up_probability": 0.557,
           "factors": {
-            "momentum": -0.18,
-            "trend": 0.13,
+            "momentum": 0.07,
+            "trend": 0.23,
             "quality": 0.51,
-            "value": -0.23,
-            "lowvol": -0.38,
-            "sentiment": -0.91
+            "value": -0.22,
+            "lowvol": -0.4,
+            "sentiment": -1.02
           },
           "news_sentiment": 0.0,
           "news_headline": null,
-          "rationale": "Ranks highly on strong return on equity, strong 50/200-DMA trend, above-average price vs 50-DMA; composite score 58/100; model up-probability 55%. Watch: very weak news coverage.",
+          "rationale": "Ranks highly on strong return on equity, strong 50/200-DMA trend, above-average 3-month return; composite score 65/100; model up-probability 56%. Watch: very weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TCS",
             "yahoo": "https://finance.yahoo.com/quote/TCS.NS"
@@ -512,44 +534,22 @@
           "symbol": "HCLTECH",
           "yahoo_symbol": "HCLTECH.NS",
           "name": "HCL Technologies",
-          "composite_score": 51.0,
-          "up_probability": 0.52,
+          "composite_score": 59.4,
+          "up_probability": 0.557,
           "factors": {
-            "momentum": 0.22,
-            "trend": 0.03,
+            "momentum": 0.38,
+            "trend": 0.32,
             "quality": -0.09,
-            "value": -0.23,
-            "lowvol": -0.63,
-            "sentiment": -0.43
+            "value": -0.24,
+            "lowvol": -0.74,
+            "sentiment": -1.02
           },
           "news_sentiment": 0.0,
-          "news_headline": "Nifty IT jumps over 2% as Wipro, Infosys, HCL Tech rally; Indian IT stocks defy global AI weakness - Moneycontrol.com",
-          "rationale": "Ranks highly on strong 50/200-DMA trend, above-average 6-month return, above-average 3-month return; composite score 51/100; model up-probability 52%. Watch: weak volume trend.",
+          "news_headline": null,
+          "rationale": "Ranks highly on strong 50/200-DMA trend, strong 6-month return, above-average price vs 200-DMA; composite score 59/100; model up-probability 56%. Watch: very weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HCLTECH",
             "yahoo": "https://finance.yahoo.com/quote/HCLTECH.NS"
-          }
-        },
-        {
-          "symbol": "TECHM",
-          "yahoo_symbol": "TECHM.NS",
-          "name": "Tech Mahindra",
-          "composite_score": 49.0,
-          "up_probability": 0.309,
-          "factors": {
-            "momentum": 0.94,
-            "trend": 0.26,
-            "quality": -0.2,
-            "value": -0.41,
-            "lowvol": -0.47,
-            "sentiment": 1.01
-          },
-          "news_sentiment": 0.2,
-          "news_headline": "Ramco Systems Wins Frost & Sullivan Award for Payroll Technology; Shares Rise 6.12% - HDFC Sky",
-          "rationale": "Ranks highly on very strong news coverage, strong price vs 200-DMA, strong 12-1 month momentum; composite score 49/100; model up-probability 31%. Watch: very weak volume trend.",
-          "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:TECHM",
-            "yahoo": "https://finance.yahoo.com/quote/TECHM.NS"
           }
         }
       ]
@@ -558,25 +558,25 @@
       "sector": "Infra",
       "display_name": "Infrastructure & Capital Goods",
       "sector_score": 60.0,
-      "sector_rationale": "Infrastructure & Capital Goods: 3M sector momentum up 3.1%; 78% of constituents above their 200-DMA.",
+      "sector_rationale": "Infrastructure & Capital Goods: 3M sector momentum up 2.3%; 78% of constituents above their 200-DMA.",
       "stocks": [
         {
           "symbol": "HAL",
           "yahoo_symbol": "HAL.NS",
           "name": "Hindustan Aeronautics",
-          "composite_score": 76.0,
-          "up_probability": 0.287,
+          "composite_score": 85.4,
+          "up_probability": 0.375,
           "factors": {
-            "momentum": 1.04,
-            "trend": 1.07,
+            "momentum": 1.01,
+            "trend": 0.98,
             "quality": 0.4,
-            "value": -0.63,
-            "lowvol": 0.27,
-            "sentiment": 0.52
+            "value": -0.64,
+            "lowvol": 0.26,
+            "sentiment": 0.62
           },
-          "news_sentiment": 0.5,
+          "news_sentiment": 0.33,
           "news_headline": "HAL, BEL, L&T: Tejas Deliveries, Rs 50,000-Crore Orders. What Should Investors Watch In 2027? - NDTV Profit",
-          "rationale": "Ranks highly on strong price vs 200-DMA, strong price vs 50-DMA, strong 6-month return; composite score 76/100; model up-probability 29%; recent news tone positive.",
+          "rationale": "Ranks highly on strong price vs 200-DMA, strong 6-month return, strong profit margin; composite score 85/100; model up-probability 38%; recent news tone positive.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:HAL",
             "yahoo": "https://finance.yahoo.com/quote/HAL.NS"
@@ -586,19 +586,19 @@
           "symbol": "ADANIPORTS",
           "yahoo_symbol": "ADANIPORTS.NS",
           "name": "Adani Ports & SEZ",
-          "composite_score": 69.8,
-          "up_probability": 0.338,
+          "composite_score": 79.2,
+          "up_probability": 0.39,
           "factors": {
-            "momentum": 1.04,
-            "trend": 0.37,
+            "momentum": 0.91,
+            "trend": 0.29,
             "quality": 0.36,
-            "value": -0.36,
-            "lowvol": -0.12,
-            "sentiment": 0.94
+            "value": -0.37,
+            "lowvol": -0.03,
+            "sentiment": 1.06
           },
-          "news_sentiment": 0.25,
+          "news_sentiment": 0.5,
           "news_headline": "Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar - NDTV Profit",
-          "rationale": "Ranks highly on very strong 3-month return, very strong profit margin, strong news coverage; composite score 70/100; model up-probability 34%.",
+          "rationale": "Ranks highly on very strong profit margin, strong news sentiment, strong 12-1 month momentum; composite score 79/100; model up-probability 39%; recent news tone positive.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ADANIPORTS",
             "yahoo": "https://finance.yahoo.com/quote/ADANIPORTS.NS"
@@ -608,19 +608,19 @@
           "symbol": "ABB",
           "yahoo_symbol": "ABB.NS",
           "name": "ABB India",
-          "composite_score": 64.6,
-          "up_probability": 0.577,
+          "composite_score": 62.5,
+          "up_probability": 0.565,
           "factors": {
-            "momentum": 0.43,
-            "trend": 0.7,
+            "momentum": 0.38,
+            "trend": 0.69,
             "quality": 0.07,
             "value": -0.96,
-            "lowvol": -0.49,
-            "sentiment": -0.91
+            "lowvol": -0.5,
+            "sentiment": -1.02
           },
           "news_sentiment": 0.0,
           "news_headline": null,
-          "rationale": "Ranks highly on very strong 12-1 month momentum, strong 50/200-DMA trend, above-average price vs 50-DMA; composite score 65/100; model up-probability 58%. Watch: very weak news coverage.",
+          "rationale": "Ranks highly on strong 12-1 month momentum, strong 50/200-DMA trend, above-average price vs 50-DMA; composite score 62/100; model up-probability 57%. Watch: very weak news coverage.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:ABB",
             "yahoo": "https://finance.yahoo.com/quote/ABB.NS"
@@ -630,44 +630,44 @@
           "symbol": "BHEL",
           "yahoo_symbol": "BHEL.NS",
           "name": "Bharat Heavy Electricals",
-          "composite_score": 53.1,
-          "up_probability": 0.48,
+          "composite_score": 49.0,
+          "up_probability": 0.39,
           "factors": {
-            "momentum": 0.75,
-            "trend": 0.38,
+            "momentum": 0.86,
+            "trend": 0.19,
             "quality": 0.1,
-            "value": -0.62,
-            "lowvol": -1.39,
-            "sentiment": -0.43
+            "value": -0.63,
+            "lowvol": -1.32,
+            "sentiment": 0.65
           },
           "news_sentiment": 0.0,
-          "news_headline": "BHEL Share Price Today: price action, valuation and peers - Univest",
-          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong earnings growth, strong price vs 200-DMA; composite score 53/100; model up-probability 48%. Watch: weak low volatility.",
+          "news_headline": "BHEL (NSE:BHEL): Why Has It Opened a Special Window for Physical Share Transfers? - Kalkine India",
+          "rationale": "Ranks highly on very strong 12-1 month momentum, very strong earnings growth, strong news coverage; composite score 49/100; model up-probability 39%. Watch: weak low volatility.",
           "chart_links": {
             "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BHEL",
             "yahoo": "https://finance.yahoo.com/quote/BHEL.NS"
           }
         },
         {
-          "symbol": "BEL",
-          "yahoo_symbol": "BEL.NS",
-          "name": "Bharat Electronics",
-          "composite_score": 52.1,
-          "up_probability": 0.361,
+          "symbol": "LT",
+          "yahoo_symbol": "LT.NS",
+          "name": "Larsen & Toubro",
+          "composite_score": 45.8,
+          "up_probability": 0.368,
           "factors": {
-            "momentum": -0.07,
-            "trend": -0.11,
-            "quality": 0.27,
-            "value": -0.77,
-            "lowvol": 0.88,
-            "sentiment": 1.5
+            "momentum": 0.01,
+            "trend": -0.31,
+            "quality": -0.34,
+            "value": -0.42,
+            "lowvol": 1.36,
+            "sentiment": 0.81
           },
-          "news_sentiment": 0.26,
-          "news_headline": "HAL, BEL, L&T: Tejas Deliveries, Rs 50,000-Crore Orders. What Should Investors Watch In 2027? - NDTV Profit",
-          "rationale": "Ranks highly on very strong news coverage, strong low volatility, strong price vs 50-DMA; composite score 52/100; model up-probability 36%. Watch: weak 50/200-DMA trend.",
+          "news_sentiment": 0.17,
+          "news_headline": "L&T NSE:LT Wins Major EPC Order Bengaluru Airport T2 - Kalkine India",
+          "rationale": "Ranks highly on strong low volatility, strong news coverage, above-average news sentiment; composite score 46/100; model up-probability 37%. Watch: weak profit margin.",
           "chart_links": {
-            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:BEL",
-            "yahoo": "https://finance.yahoo.com/quote/BEL.NS"
+            "tradingview": "https://www.tradingview.com/chart/?symbol=NSE:LT",
+            "yahoo": "https://finance.yahoo.com/quote/LT.NS"
           }
         }
       ]
